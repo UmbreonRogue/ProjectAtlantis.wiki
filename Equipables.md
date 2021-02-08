@@ -1,0 +1,3 @@
+![](https://i.imgur.com/LrNWN6x.png) ![](https://i.imgur.com/QVre4uY.png) ![](https://i.imgur.com/KxRiJ18.png) Atlantic Armor
+- Consists of helmet, chainmail, and greaves
+4/5/4 defense respectively, with an additional +4 in the set bonus, giving a total of 17 defense.  Crafted at an anvil with twenty-five Atlantic Bars, thirty-five Atlantic Bars, and thirty Atlantic Bars respectively, requiring a total of ninety bars for the whole set to be crafted.
