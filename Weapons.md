@@ -20,7 +20,7 @@
 ![](https://i.imgur.com/fNLpK0P.png)  Queen Bumbletuna
 - Deals 19 summon damage.
 - Costs 11 mana
-- Fished up in any body of honey after Queen Bee is defeated.  It summons a worker bumbletuna that headbutts targeted enemies.
+- Fished up in any body of honey after Queen Bee is defeated.  It summons a worker bumbletuna that headbutts targeted enemies.  It only occupies 0.75 minion slots.
 
 ![](https://i.imgur.com/cvPRyYD.png) Knight Swordfish
 - Deals 30 melee damage
